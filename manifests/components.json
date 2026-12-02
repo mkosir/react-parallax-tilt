@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "components": {
+    "react-parallax-tilt": {
+      "id": "react-parallax-tilt",
+      "name": "ReactParallaxTilt",
+      "docgen": {
+        "$ref": "../services/core/docgen/react-parallax-tilt.json#/components/react-parallax-tilt"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/react-parallax-tilt.json#/components/react-parallax-tilt"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

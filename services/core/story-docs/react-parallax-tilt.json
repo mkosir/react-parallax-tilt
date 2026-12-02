@@ -1,0 +1,188 @@
+{
+  "components": {
+    "react-parallax-tilt": {
+      "id": "react-parallax-tilt",
+      "name": "ReactParallaxTilt",
+      "path": "./stories/ReactParallaxTilt.stories.tsx",
+      "stories": {
+        "react-parallax-tilt--default": {
+          "id": "react-parallax-tilt--default",
+          "name": "Default",
+          "snippet": "const Default = () => <_Default />;",
+          "template": [
+            "const Default = () => <_Default />;"
+          ]
+        },
+        "react-parallax-tilt--keep-floating": {
+          "id": "react-parallax-tilt--keep-floating",
+          "name": "Keep floating",
+          "snippet": "const KeepFloating = () => <_KeepFloating />;",
+          "template": [
+            "const KeepFloating = () => <_KeepFloating />;"
+          ]
+        },
+        "react-parallax-tilt--reverse-tilt": {
+          "id": "react-parallax-tilt--reverse-tilt",
+          "name": "Reverse tilt",
+          "snippet": "const ReverseTilt = () => <_ReverseTilt />;",
+          "template": [
+            "const ReverseTilt = () => <_ReverseTilt />;"
+          ]
+        },
+        "react-parallax-tilt--scale": {
+          "id": "react-parallax-tilt--scale",
+          "name": "Scale",
+          "snippet": "const Scale = () => <_TiltScale />;",
+          "template": [
+            "const Scale = () => <_TiltScale />;"
+          ]
+        },
+        "react-parallax-tilt--scale-no-tilt": {
+          "id": "react-parallax-tilt--scale-no-tilt",
+          "name": "Scale - No tilt",
+          "snippet": "const ScaleNoTilt = () => <_ScaleNoTilt />;",
+          "template": [
+            "const ScaleNoTilt = () => <_ScaleNoTilt />;"
+          ]
+        },
+        "react-parallax-tilt--tilt-disable-axis": {
+          "id": "react-parallax-tilt--tilt-disable-axis",
+          "name": "Disable x/y axis",
+          "snippet": "const TiltDisableAxis = () => <_TiltDisableAxis />;",
+          "template": [
+            "const TiltDisableAxis = () => <_TiltDisableAxis />;"
+          ]
+        },
+        "react-parallax-tilt--initial-tilt": {
+          "id": "react-parallax-tilt--initial-tilt",
+          "name": "Initial tilt",
+          "snippet": "const InitialTilt = () => <_InitialTilt />;",
+          "template": [
+            "const InitialTilt = () => <_InitialTilt />;"
+          ]
+        },
+        "react-parallax-tilt--flip-vh": {
+          "id": "react-parallax-tilt--flip-vh",
+          "name": "Flip vertically/horizontally",
+          "snippet": "const FlipVH = () => <_FlipVH />;",
+          "template": [
+            "const FlipVH = () => <_FlipVH />;"
+          ]
+        },
+        "react-parallax-tilt--flip-page": {
+          "id": "react-parallax-tilt--flip-page",
+          "name": "Flip page",
+          "snippet": "const FlipPage = () => <_FlipPage />;",
+          "template": [
+            "const FlipPage = () => <_FlipPage />;"
+          ]
+        },
+        "react-parallax-tilt--parallax-effect": {
+          "id": "react-parallax-tilt--parallax-effect",
+          "name": "Parallax effect",
+          "snippet": "const ParallaxEffect = () => <_ParallaxEffect />;",
+          "template": [
+            "const ParallaxEffect = () => <_ParallaxEffect />;"
+          ]
+        },
+        "react-parallax-tilt--parallax-effect-glare-scale": {
+          "id": "react-parallax-tilt--parallax-effect-glare-scale",
+          "name": "Parallax effect - Glare & Scale",
+          "snippet": "const ParallaxEffectGlareScale = () => <_ParallaxEffectGlareScale />;",
+          "template": [
+            "const ParallaxEffectGlareScale = () => <_ParallaxEffectGlareScale />;"
+          ]
+        },
+        "react-parallax-tilt--parallax-effect-img": {
+          "id": "react-parallax-tilt--parallax-effect-img",
+          "name": "Parallax effect image",
+          "snippet": "const ParallaxEffectImg = () => <_ParallaxEffectImg />;",
+          "template": [
+            "const ParallaxEffectImg = () => <_ParallaxEffectImg />;"
+          ]
+        },
+        "react-parallax-tilt--tilt-img": {
+          "id": "react-parallax-tilt--tilt-img",
+          "name": "Tilt image",
+          "snippet": "const TiltImg = () => <_TiltImg />;",
+          "template": [
+            "const TiltImg = () => <_TiltImg />;"
+          ]
+        },
+        "react-parallax-tilt--glare-effect": {
+          "id": "react-parallax-tilt--glare-effect",
+          "name": "Glare effect",
+          "snippet": "const GlareEffect = () => <_GlareEffect />;",
+          "template": [
+            "const GlareEffect = () => <_GlareEffect />;"
+          ]
+        },
+        "react-parallax-tilt--glare-effect-no-tilt": {
+          "id": "react-parallax-tilt--glare-effect-no-tilt",
+          "name": "Glare effect - No tilt",
+          "snippet": "const GlareEffectNoTilt = () => <_GlareEffectNoTilt />;",
+          "template": [
+            "const GlareEffectNoTilt = () => <_GlareEffectNoTilt />;"
+          ]
+        },
+        "react-parallax-tilt--glare-effect-360": {
+          "id": "react-parallax-tilt--glare-effect-360",
+          "name": "Glare effect - 360",
+          "snippet": "const GlareEffect360 = () => <_GlareEffect360 />;",
+          "template": [
+            "const GlareEffect360 = () => <_GlareEffect360 />;"
+          ]
+        },
+        "react-parallax-tilt--track-on-window": {
+          "id": "react-parallax-tilt--track-on-window",
+          "name": "Track on window",
+          "snippet": "const TrackOnWindow = () => <_TrackOnWindow />;",
+          "template": [
+            "const TrackOnWindow = () => <_TrackOnWindow />;"
+          ]
+        },
+        "react-parallax-tilt--tilt-manual-input": {
+          "id": "react-parallax-tilt--tilt-manual-input",
+          "name": "Tilt manual input",
+          "snippet": "const TiltManualInput = () => <_TiltManualInput />;",
+          "template": [
+            "const TiltManualInput = () => <_TiltManualInput />;"
+          ]
+        },
+        "react-parallax-tilt--multiple-tilt": {
+          "id": "react-parallax-tilt--multiple-tilt",
+          "name": "Multiple tilt",
+          "snippet": "const MultipleTilt = () => <_MultipleTilt />;",
+          "template": [
+            "const MultipleTilt = () => <_MultipleTilt />;"
+          ]
+        },
+        "react-parallax-tilt--multiple-tilt-scroll": {
+          "id": "react-parallax-tilt--multiple-tilt-scroll",
+          "name": "Multiple tilt - Scroll",
+          "snippet": "const MultipleTiltScroll = () => <_MultipleTiltScroll />;",
+          "template": [
+            "const MultipleTiltScroll = () => <_MultipleTiltScroll />;"
+          ]
+        },
+        "react-parallax-tilt--event-tilt-angle": {
+          "id": "react-parallax-tilt--event-tilt-angle",
+          "name": "Event - Tilt angle",
+          "snippet": "const EventTiltAngle = () => <_EventTiltAngle />;",
+          "template": [
+            "const EventTiltAngle = () => <_EventTiltAngle />;"
+          ]
+        },
+        "react-parallax-tilt--event-params": {
+          "id": "react-parallax-tilt--event-params",
+          "name": "Event - Params",
+          "snippet": "const EventParams = () => <_EventParams />;",
+          "template": [
+            "const EventParams = () => <_EventParams />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
