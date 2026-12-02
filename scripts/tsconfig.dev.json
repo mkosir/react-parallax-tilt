@@ -9,5 +9,12 @@
   // Type check and lint all files and folders.
   // Explicitly include those starting with a dot (.) as they are ignored by default in glob patterns.
   "include": ["../.", "../.storybook/**/*", "../.commitlintrc.ts"],
-  "exclude": ["../dist", "../node_modules"]
+  "exclude": [
+    "../dist",
+    "../node_modules",
+    "../build-storybook-static",
+    "../test-e2e-report",
+    "../test-e2e-results",
+    "../test-unit-report"
+  ]
 }
