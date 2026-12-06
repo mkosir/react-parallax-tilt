@@ -25,6 +25,7 @@ const defaultTiltProps: TiltProps = {
 };
 
 export const defaultProps: ReactParallaxTiltProps = {
+  respectReducedMotion: false,
   scale: 1,
   perspective: 1000,
   flipVertically: false,

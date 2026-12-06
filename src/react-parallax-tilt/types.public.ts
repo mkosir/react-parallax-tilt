@@ -37,6 +37,10 @@ export type ReactParallaxTiltProps = TiltProps &
      */
     children?: React.ReactNode;
     /**
+     * Suppress tilt, scale and glare when the user prefers reduced motion.
+     */
+    respectReducedMotion?: boolean;
+    /**
      * Scale of the component (`1.5 = 150%, 2 = 200%`).
      */
     scale?: number;

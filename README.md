@@ -72,6 +72,9 @@ Here's the complete list of available props and their default values:
 **tiltEnable**: _boolean_ ▶︎ `true`  
 Enables/disables the tilt effect.
 
+**respectReducedMotion**: _boolean_ ▶︎ `false`\
+Follows the system's `prefers-reduced-motion` setting, including changes while mounted. When reduced motion is enabled, tilt, scale and glare stop immediately. Explicit horizontal and vertical flips still apply without animation. `onMove` continues to receive events with zero tilt and glare values.
+
 **tiltReverse**: _boolean_ ▶︎ `false`  
 Reverses the tilt direction.
 

@@ -31,12 +31,17 @@ export class ReactParallaxTilt extends PureComponent<ReactParallaxTiltProps> {
   };
   private tilt: Tilt | null = null;
   private glare: Glare | null = null;
+  private motionPreference: MediaQueryList | null = null;
+  private unsubscribeMotionPreference?: () => void;
+  private reducedMotion = false;
 
   public componentDidMount() {
     this.tilt = new Tilt();
     this.initGlare();
     this.setSize();
     this.addEventListeners();
+    this.watchMotionPreference();
+    this.syncMotionPreference();
     if (typeof CustomEvent === 'undefined') return;
     const autoreset = new CustomEvent<CustomEventType>('autoreset');
     this.mainLoop(autoreset);
@@ -49,13 +54,48 @@ export class ReactParallaxTilt extends PureComponent<ReactParallaxTiltProps> {
       cancelAnimationFrame(this.wrapperEl.updateAnimationId);
     }
     this.removeEventListeners();
+    this.unwatchMotionPreference();
   }
 
-  public componentDidUpdate() {
-    const eventType = new CustomEvent<CustomEventType>('propChange');
+  public componentDidUpdate(prevProps: ReactParallaxTiltProps) {
+    if (prevProps.respectReducedMotion !== this.props.respectReducedMotion) {
+      this.unwatchMotionPreference();
+      this.watchMotionPreference();
+    }
+    const eventType = new CustomEvent<CustomEventType>(this.syncMotionPreference() ? 'autoreset' : 'propChange');
     this.mainLoop(eventType);
     this.emitOnMove(eventType);
   }
+
+  private unwatchMotionPreference() {
+    this.unsubscribeMotionPreference?.();
+    this.unsubscribeMotionPreference = undefined;
+    this.motionPreference = null;
+  }
+
+  private watchMotionPreference() {
+    if (!this.props.respectReducedMotion || typeof window.matchMedia !== 'function') return;
+
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.motionPreference = media;
+    media.addEventListener('change', this.onMotionPreferenceChange);
+    this.unsubscribeMotionPreference = () => media.removeEventListener('change', this.onMotionPreferenceChange);
+  }
+
+  // Input or a queued frame can observe the new value before the media query dispatches change.
+  private syncMotionPreference() {
+    const reduced = this.motionPreference?.matches ?? false;
+    if (reduced === this.reducedMotion) return false;
+    this.reducedMotion = reduced;
+    return true;
+  }
+
+  private onMotionPreferenceChange = () => {
+    if (!this.syncMotionPreference()) return;
+    const event = new CustomEvent<CustomEventType>('autoreset');
+    this.mainLoop(event);
+    this.emitOnMove(event);
+  };
 
   private addEventListeners() {
     const { trackOnWindow, gyroscope } = this.props;
@@ -153,6 +193,20 @@ export class ReactParallaxTilt extends PureComponent<ReactParallaxTiltProps> {
     if (this.wrapperEl.updateAnimationId !== null) {
       cancelAnimationFrame(this.wrapperEl.updateAnimationId);
     }
+    if (this.reducedMotion) {
+      const { style, flipVertically, flipHorizontally } = this.props;
+      const transform = style?.transform ?? '';
+      const flips = [flipVertically && 'rotateX(180deg)', flipHorizontally && 'rotateY(180deg)'].filter(Boolean);
+      const wrapper = this.wrapperEl.node!;
+      if (transform && transform !== 'none') flips.unshift(transform);
+      wrapper.style.transform = flips.join(' ') || transform;
+      finishTransition(wrapper, 'transform');
+      if (this.glare) {
+        this.glare.glareEl.style.opacity = '0';
+        finishTransition(this.glare.glareEl, 'opacity');
+      }
+      return;
+    }
     this.processInput(event);
     this.update(event.type);
     this.wrapperEl.updateAnimationId = requestAnimationFrame(this.renderFrame);
@@ -176,13 +230,25 @@ export class ReactParallaxTilt extends PureComponent<ReactParallaxTiltProps> {
   };
 
   private onMove = (event: SupportedEvent): void => {
-    this.mainLoop(event);
+    if (this.syncMotionPreference() || !this.reducedMotion) this.mainLoop(event);
     this.emitOnMove(event);
   };
 
   private emitOnMove(event: SupportedEvent) {
     const { onMove } = this.props;
     if (!onMove) {
+      return;
+    }
+    if (this.reducedMotion) {
+      onMove({
+        tiltAngleX: 0,
+        tiltAngleY: 0,
+        tiltAngleXPercentage: 0,
+        tiltAngleYPercentage: 0,
+        glareAngle: 0,
+        glareOpacity: 0,
+        event,
+      });
       return;
     }
     let glareAngle = 0;
@@ -330,6 +396,10 @@ export class ReactParallaxTilt extends PureComponent<ReactParallaxTiltProps> {
   };
 
   public renderFrame = (): void => {
+    if (this.motionPreference?.matches) {
+      this.onMotionPreferenceChange();
+      return;
+    }
     this.resetWrapperElTransform();
 
     this.renderPerspective();
@@ -384,5 +454,13 @@ export class ReactParallaxTilt extends PureComponent<ReactParallaxTiltProps> {
         {children}
       </div>
     );
+  }
+}
+
+// Settle the component's effect without replacing the wrapper's transition list.
+function finishTransition(element: HTMLElement, property: 'transform' | 'opacity') {
+  if (typeof element.getAnimations !== 'function') return;
+  for (const animation of element.getAnimations()) {
+    if ('transitionProperty' in animation && animation.transitionProperty === property) animation.finish();
   }
 }
