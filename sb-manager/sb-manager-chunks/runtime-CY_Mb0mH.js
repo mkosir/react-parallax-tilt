@@ -1,9 +1,9 @@
 import { a as __toESM, n as __esmMin } from "./runtime-XrdeG17s.js";
-import { Ct as createGlobal, Dr as core_events_default, Et as init_emotion, Ft as addons, Nr as _storybook_global_react_default, Or as init_core_events, Rr as init__storybook_global_react, S as init_create, Ur as useEffect, Vt as init_manager_api, yt as Global } from "./runtime-BdYGaLdD.js";
-import { _ as init_status_store, b as StorybookError, c as USER_TAG_FILTER, g as createStatusStore, i as init_universal_store, l as init_tags$1, m as UNIVERSAL_STATUS_STORE_OPTIONS, n as useUniversalStore, r as UniversalStore, s as BUILT_IN_FILTERS, t as init_use_universal_store_manager, x as init_storybook_error } from "./runtime-DP3lBIW1.js";
+import { Ct as createGlobal, Dr as core_events_default, Et as init_emotion, Ft as addons, Nr as _storybook_global_react_default, Or as init_core_events, P as init_client_logger, Rr as init__storybook_global_react, S as init_create, Ur as useEffect, Vt as init_manager_api, l as init_types, yt as Global } from "./runtime-BdYGaLdD.js";
+import { _ as init_status_store, b as StorybookError, c as USER_TAG_FILTER, g as createStatusStore, i as init_universal_store, l as init_tags$1, m as UNIVERSAL_STATUS_STORE_OPTIONS, n as useUniversalStore, r as UniversalStore, s as BUILT_IN_FILTERS, t as init_use_universal_store_manager, x as init_storybook_error } from "./runtime-96KC_yOJ.js";
 import { r as require_memoizerific } from "./runtime-xMc0wLdH.js";
-import { B as init_review_context, F as init_ReviewProvider, H as Layout, J as useLayout, P as ReviewProvider, R as ReviewPersistentLayer, U as init_Layout, V as useReviewContext, X as init_ManagerErrorBoundary, Y as ManagerErrorBoundary, q as init_LayoutProvider, z as init_ReviewPersistentLayer } from "./runtime-CmBc8FcO.js";
-import { c as PreviewConnected, d as init_Panel, i as init_Sidebar, l as init_Preview, r as Sidebar, u as Panel } from "./runtime-CI728sn0.js";
+import { B as init_review_context, F as init_ReviewProvider, H as Layout, J as useLayout, P as ReviewProvider, R as ReviewPersistentLayer, U as init_Layout, V as useReviewContext, X as init_ManagerErrorBoundary, Y as ManagerErrorBoundary, q as init_LayoutProvider, z as init_ReviewPersistentLayer } from "./runtime-C3gtY0kj.js";
+import { c as PreviewConnected, d as init_Panel, i as init_Sidebar, l as init_Preview, r as Sidebar, u as Panel } from "./runtime-B1uCQKyq.js";
 import { r as titleToPath, t as init_csf } from "./runtime-BNXwvEa9.js";
 //#region src/manager-api/modules/layout.ts
 var isPagesViewMode, focusableUIElements;
@@ -21,6 +21,18 @@ var init_layout = __esmMin((() => {
 		sidebarRegion: "storybook-sidebar-region",
 		showSidebar: "storybook-show-sidebar"
 	};
+}));
+//#endregion
+//#region src/manager-api/modules/addons.ts
+function ensurePanel(panels, selectedPanel, currentPanel) {
+	const keys = Object.keys(panels ?? {});
+	if (keys.indexOf(selectedPanel) >= 0) return selectedPanel;
+	if (keys.length) return keys[0];
+	return currentPanel;
+}
+var init_addons = __esmMin((() => {
+	init_client_logger();
+	init_types();
 }));
 //#endregion
 //#region src/manager-errors.ts
@@ -200,4 +212,4 @@ var init_App = __esmMin((() => {
 	};
 }));
 //#endregion
-export { computeStatusFilterFn as a, isOwnEntry as c, focusableUIElements as d, init_layout as f, init_tags as i, StatusTypeIdMismatchError as l, init_App as n, init_statuses as o, isPagesViewMode as p, computeTagsFilterFn as r, init_stories as s, App as t, init_manager_errors as u };
+export { computeStatusFilterFn as a, isOwnEntry as c, ensurePanel as d, init_addons as f, isPagesViewMode as h, init_tags as i, StatusTypeIdMismatchError as l, init_layout as m, init_App as n, init_statuses as o, focusableUIElements as p, computeTagsFilterFn as r, init_stories as s, App as t, init_manager_errors as u };

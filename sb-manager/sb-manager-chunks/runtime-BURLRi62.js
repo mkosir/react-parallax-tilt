@@ -1,13 +1,13 @@
 import { a as __toESM, n as __esmMin } from "./runtime-XrdeG17s.js";
 import { $ as Select, At as useTheme, B as Button, Bn as ListUnorderedIcon, Br as memo, Dn as EditorIcon, Dt as keyframes, En as DocumentIcon, Et as init_emotion, F as logger, Fr as createContext, G as ErrorFormatter, Gn as PlayHollowIcon, Gr as useLayoutEffect, Gt as internal_universalChecklistStore, H as Collapsible$1, Hn as MarkupIcon, Hr as useContext, Ht as internal_UniversalStore, I as once, In as GlobeIcon, Jn as ShareAltIcon, Jr as useRef, K as Form, Kr as useMemo, Lr as forwardRef, Mr as Fragment, Mt as Consumer, Nr as _storybook_global_react_default, On as EllipsisIcon, Or as init_core_events, Ot as styled, P as init_client_logger, Pn as FilterIcon, R as ActionList, Rr as init__storybook_global_react, Rt as experimental_useStatusStore, Sn as CollapseIcon$1, Sr as STORIES_EXPAND_ALL, Tn as DeleteIcon, Ur as useEffect, Ut as internal_checklistStore, V as Card, Vn as LockIcon, Vr as useCallback, Vt as init_manager_api, Wn as PlayAllHollowIcon, Wt as internal_fullTestProviderStore, X as PopoverProvider, Xr as useSyncExternalStore, Xt as shortcutToHumanString, Yr as useState, Z as ProgressSpinner, Zn as StatusPassIcon, _n as ChevronSmallUpIcon, _r as PREVIEW_INITIALIZED, a as Addon_TypesEnum, an as AlertIcon, ar as UndoIcon, bn as CloseIcon, br as SIDEBAR_OPEN_CONTEXT_MENU, c as REVIEW_STATUS_TYPE_ID, cn as BeakerIcon, ct as TabList, dt as ToggleButton, er as SweepIcon, fn as CheckIcon, gt as init_components, hr as PRELOAD_ENTRIES, in as useStorybookState, ir as TrashIcon, jn as EyeCloseIcon, jt as withTheme, kn as ExpandAltIcon, l as init_types$1, ln as BookIcon, lt as TabPanel, nr as TimeIcon, ot as StorybookLogo, pn as ChevronDownIcon, pt as TooltipNote, q as Link, qn as SearchIcon, qr as useReducer, qt as internal_useUniversalStore, rn as useStorybookApi, sn as BatchAcceptIcon, sr as WandIcon, tr as SyncIcon, tt as Spaced, ur as init_icons, vn as CircleHollowIcon, vt as useTabsState, wn as CopyIcon, wt as css, xn as CogIcon, xr as STORIES_COLLAPSE_ALL, xt as color, yn as CloseAltIcon, z as Badge, zn as LightningIcon, zt as experimental_useTestProviderStore } from "./runtime-BdYGaLdD.js";
-import { N as init_useCopyButton, P as useCopyButton, _ as init_status_store, a as getActiveFilterCount, c as USER_TAG_FILTER, d as init_checklistData, h as countStatusesByValue, l as init_tags, o as init_story_index_filters, s as BUILT_IN_FILTERS, u as checklistData, v as statusValueDescription, y as statusValueShortName } from "./runtime-DP3lBIW1.js";
+import { I as init_useCopyButton, L as useCopyButton, _ as init_status_store, a as getActiveFilterCount, c as USER_TAG_FILTER, d as init_checklistData, h as countStatusesByValue, l as init_tags, o as init_story_index_filters, s as BUILT_IN_FILTERS, u as checklistData, v as statusValueDescription, y as statusValueShortName } from "./runtime-96KC_yOJ.js";
 import { a as Downshift, c as init_function, d as debounce, i as require_fuse, n as escapeRegExp, o as init_downshift_esm, t as init_string, u as throttle } from "./runtime-BlZXKO33.js";
 import { t as require_store2 } from "./runtime-C7zpceWe.js";
 import { c as $cc8e610d5d6e3fe4$export$cb6da89c6af1a8ec, i as $85410e0c3cc54f1d$export$c84671f46d6a1ca, j as useTransitionMap, k as init_esm, n as $eb6255cbf080eb7d$export$7e0eeb9da702a085, u as $af827553fd3cf456$export$c79fc6492f3af13d } from "./runtime-CG9w-onA.js";
 import { a as curriedLighten$1, i as curriedDarken$1, o as curriedTransparentize$1, s as init_polished_esm } from "./runtime-xMc0wLdH.js";
-import { B as init_review_context, E as init_Shortcut, G as init_NotificationList, I as collectReviewStoryIds, J as useLayout, L as init_review_status, T as Shortcut, V as useReviewContext, W as NotificationList, a as TextFlip, c as init_Particles, l as Optional, o as init_TextFlip, q as init_LayoutProvider, s as Particles, u as init_Optional } from "./runtime-CmBc8FcO.js";
-import { a as computeStatusFilterFn, c as isOwnEntry, d as focusableUIElements, f as init_layout, i as init_tags$1, o as init_statuses, p as isPagesViewMode, r as computeTagsFilterFn, s as init_stories } from "./runtime-B7ExEE_Z.js";
-import { f as init_useLandmark, p as useLandmark, v as MEDIA_DESKTOP_BREAKPOINT, y as init_constants } from "./runtime-CI728sn0.js";
+import { B as init_review_context, E as init_Shortcut, G as init_NotificationList, I as collectReviewStoryIds, J as useLayout, L as init_review_status, T as Shortcut, V as useReviewContext, W as NotificationList, a as TextFlip, c as init_Particles, l as Optional, o as init_TextFlip, q as init_LayoutProvider, s as Particles, u as init_Optional } from "./runtime-C3gtY0kj.js";
+import { a as computeStatusFilterFn, c as isOwnEntry, h as isPagesViewMode, i as init_tags$1, m as init_layout, o as init_statuses, p as focusableUIElements, r as computeTagsFilterFn, s as init_stories } from "./runtime-CY_Mb0mH.js";
+import { f as init_useLandmark, p as useLandmark, v as MEDIA_DESKTOP_BREAKPOINT, y as init_constants } from "./runtime-B1uCQKyq.js";
 import { a as init_Tree$1, c as $89d060d8eb451127$export$7fbedc92909ed28e, f as init_Collection, n as init_Virtualizer, o as $89d060d8eb451127$export$4b687e3f663d618c, r as $143fb904d86051ce$export$89be5a243e59c4b2, s as $89d060d8eb451127$export$53d36ab85dc89436, t as init_Button, u as $7705c033048f6da7$export$353f5b6fc5456de1 } from "./runtime-DBjTB6Ii.js";
 import { C as $42ceafc619f9c3ba$export$fb8073518f34e6ec } from "./runtime-CGUSg8Qv.js";
 import { C as searchItem, S as scrollIntoView, T as init_manager_stores, _ as hoistSingleStoryComponents, a as init_keybinding, b as isBranch, c as getGroupDualStatus, d as getStatus, f as init_status, g as getStateType, h as getAncestorIds$1, l as getGroupStatus, m as addStoryRows, o as matchesKeyCode, p as shouldShowChangeStatus, s as matchesModifiers, u as getMostCriticalStatusValue, v as indexToTree, w as storyRowId, x as isStoryRow, y as init_tree } from "../runtime.js";
@@ -4404,7 +4404,7 @@ function LandmarkCard(props) {
 		outlineAttrs: landmarkProps
 	});
 }
-var DEFAULT_HEIGHT, HoverCard, Collapsible, Content$1, Bar, Action, Filters, CollapseToggle, RunButton, StatusButton, TestProvider, TestingWidget;
+var DEFAULT_HEIGHT, PASSED_BORDER_DURATION_MS, HoverCard, Collapsible, Content$1, Bar, Action, Filters, CollapseToggle, RunButton, StatusButton, TestProvider, TestingWidget;
 var init_TestingWidget = __esmMin((() => {
 	init__storybook_global_react();
 	init_client_logger();
@@ -4416,6 +4416,7 @@ var init_TestingWidget = __esmMin((() => {
 	init_Optional();
 	init_useDynamicFavicon();
 	DEFAULT_HEIGHT = 500;
+	PASSED_BORDER_DURATION_MS = 4e3;
 	HoverCard = styled(Card)({
 		display: "flex",
 		flexDirection: "column-reverse",
@@ -4499,6 +4500,15 @@ var init_TestingWidget = __esmMin((() => {
 		const [isChangingCollapse, setChangingCollapse] = useState(false);
 		const [isUpdated, setIsUpdated] = useState(false);
 		const settingsUpdatedTimeoutRef = useRef();
+		const [isPassed, setIsPassed] = useState(false);
+		const passedTimeoutRef = useRef();
+		const clearPassedState = useCallback(() => {
+			clearTimeout(passedTimeoutRef.current);
+			setIsPassed(false);
+		}, []);
+		useEffect(() => {
+			return () => clearTimeout(passedTimeoutRef.current);
+		}, []);
 		useEffect(() => {
 			const unsubscribe = internal_fullTestProviderStore.onSettingsChanged(() => {
 				setIsUpdated(true);
@@ -4539,6 +4549,27 @@ var init_TestingWidget = __esmMin((() => {
 		const isRunning = Object.values(testProviderStates).some((testProviderState) => testProviderState === "test-provider-state:running");
 		const isCrashed = Object.values(testProviderStates).some((testProviderState) => testProviderState === "test-provider-state:crashed");
 		const hasTestProviders = Object.values(registeredTestProviders).length > 0;
+		const prevTestProviderStatesRef = useRef(testProviderStates);
+		useEffect(() => {
+			const prevStates = prevTestProviderStatesRef.current;
+			prevTestProviderStatesRef.current = testProviderStates;
+			const anyNewlySucceeded = Object.entries(testProviderStates).some(([id, state]) => state === "test-provider-state:succeeded" && prevStates[id] === "test-provider-state:running");
+			if (isRunning || isCrashed || errorCount > 0 || warningCount > 0) clearPassedState();
+			else if (anyNewlySucceeded) {
+				setIsPassed(true);
+				clearTimeout(passedTimeoutRef.current);
+				passedTimeoutRef.current = setTimeout(() => {
+					setIsPassed(false);
+				}, PASSED_BORDER_DURATION_MS);
+			}
+		}, [
+			testProviderStates,
+			isRunning,
+			isCrashed,
+			errorCount,
+			warningCount,
+			clearPassedState
+		]);
 		const wasCrashedRef = useRef(false);
 		useEffect(() => {
 			if (isCrashed && !wasCrashedRef.current) toggleCollapsed(void 0, false);
@@ -4549,8 +4580,9 @@ var init_TestingWidget = __esmMin((() => {
 		return /* @__PURE__ */ _storybook_global_react_default.createElement(LandmarkCard, {
 			id: "storybook-testing-module",
 			"data-updated": isUpdated,
+			"data-passed": isPassed,
 			outlineAnimation: isRunning ? "spin" : "none",
-			outlineColor: isCrashed || isRunning && errorCount > 0 ? "negative" : isUpdated ? "positive" : void 0
+			outlineColor: isCrashed || isRunning && errorCount > 0 ? "negative" : isUpdated || isPassed ? "positive" : void 0
 		}, /* @__PURE__ */ _storybook_global_react_default.createElement("h2", {
 			id: "storybook-testing-widget-heading",
 			className: "sb-sr-only"
@@ -4600,6 +4632,7 @@ var init_TestingWidget = __esmMin((() => {
 			id: "clear-statuses",
 			onClick: (e) => {
 				e.stopPropagation();
+				clearPassedState();
 				clearStatuses();
 			},
 			disabled: isRunning,
